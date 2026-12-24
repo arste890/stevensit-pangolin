@@ -55,3 +55,9 @@ drizzle.config.ts
 server/setup/migrations.ts
 solo.yml
 allowedDevOrigins.json
+
+# Local Claude Code files
+.claude/
+CLAUDE.local.md
+.claude.json
+.claudeignore
